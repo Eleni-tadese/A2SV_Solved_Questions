@@ -6,14 +6,15 @@
 
 | Total Problems | Topics |
 |---|---|
-| 1 | 3 |
+| 2 | 4 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
 - [brute force](#brute-force) (1)
-- [implementation](#implementation) (1)
+- [implementation](#implementation) (2)
+- [number theory](#number-theory) (1)
 - [strings](#strings) (1)
 
 ---
@@ -29,6 +30,13 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 236A | [Boy or Girl](https://codeforces.com/contest/236/problem/A) | 800 | [PyPy 3-64](https://github.com/Eleni-tadese/A2SV_Solved_Questions/blob/HEAD/236/A%20-%20Boy%20or%20Girl/solution.txt) |
+| 236B | [Easy Number Challenge](https://codeforces.com/contest/236/problem/B) | 1300 | [PyPy 3-64](https://github.com/Eleni-tadese/A2SV_Solved_Questions/blob/HEAD/236/B%20-%20Easy%20Number%20Challenge/solution.txt) |
+
+### number theory
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 236B | [Easy Number Challenge](https://codeforces.com/contest/236/problem/B) | 1300 | [PyPy 3-64](https://github.com/Eleni-tadese/A2SV_Solved_Questions/blob/HEAD/236/B%20-%20Easy%20Number%20Challenge/solution.txt) |
 
 ### strings
 
