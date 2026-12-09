@@ -1,0 +1,17 @@
+import sys
+ 
+ 
+def main() -> None:
+    username = sys.stdin.readline().strip()
+    if not username:
+        return
+ 
+    distinct_count = len(set(username))
+    if distinct_count % 2 == 0:
+        print("CHAT WITH HER!")
+    else:
+        print("IGNORE HIM!")
+ 
+ 
+if __name__ == "__main__":
+    main()
