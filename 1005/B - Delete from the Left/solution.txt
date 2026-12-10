@@ -1,0 +1,22 @@
+import sys
+ 
+ 
+def solve() -> None:
+  data = sys.stdin.read().split()
+  if len(data) < 2:
+    return
+  s, t = data[0], data[1]
+  i, j = len(s) - 1, len(t) - 1
+  common_suffix = 0
+ 
+  while i >= 0 and j >= 0 and s[i] == t[j]:
+    common_suffix += 1
+    i -= 1
+    j -= 1
+ 
+  ans = len(s) + len(t) - 2 * common_suffix
+  print(ans)
+ 
+ 
+if __name__ == "__main__":
+  solve()
