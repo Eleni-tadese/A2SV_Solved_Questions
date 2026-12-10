@@ -65,9 +65,19 @@
 ## String
 |  |
 | ------- |
+| [0032-longest-valid-parentheses](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/0032-longest-valid-parentheses) |
 | [0392-is-subsequence](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/0392-is-subsequence) |
 ## Dynamic Programming
 |  |
 | ------- |
+| [0032-longest-valid-parentheses](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/0032-longest-valid-parentheses) |
 | [0392-is-subsequence](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/0392-is-subsequence) |
+## Stack
+|  |
+| ------- |
+| [0032-longest-valid-parentheses](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/0032-longest-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0032-longest-valid-parentheses](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/0032-longest-valid-parentheses) |
 <!---LeetCode Topics End-->
