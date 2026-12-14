@@ -84,16 +84,24 @@
 |  |
 | ------- |
 | [1512-number-of-good-pairs](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/1512-number-of-good-pairs) |
+| [2001-number-of-pairs-of-interchangeable-rectangles](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/2001-number-of-pairs-of-interchangeable-rectangles) |
 ## Hash Table
 |  |
 | ------- |
 | [1512-number-of-good-pairs](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/1512-number-of-good-pairs) |
+| [2001-number-of-pairs-of-interchangeable-rectangles](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/2001-number-of-pairs-of-interchangeable-rectangles) |
 ## Math
 |  |
 | ------- |
 | [1512-number-of-good-pairs](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/1512-number-of-good-pairs) |
+| [2001-number-of-pairs-of-interchangeable-rectangles](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/2001-number-of-pairs-of-interchangeable-rectangles) |
 ## Counting
 |  |
 | ------- |
 | [1512-number-of-good-pairs](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/1512-number-of-good-pairs) |
+| [2001-number-of-pairs-of-interchangeable-rectangles](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/2001-number-of-pairs-of-interchangeable-rectangles) |
+## Number Theory
+|  |
+| ------- |
+| [2001-number-of-pairs-of-interchangeable-rectangles](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/2001-number-of-pairs-of-interchangeable-rectangles) |
 <!---LeetCode Topics End-->
