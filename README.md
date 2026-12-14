@@ -80,4 +80,20 @@
 |  |
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/0032-longest-valid-parentheses) |
+## Array
+|  |
+| ------- |
+| [1512-number-of-good-pairs](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/1512-number-of-good-pairs) |
+## Hash Table
+|  |
+| ------- |
+| [1512-number-of-good-pairs](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/1512-number-of-good-pairs) |
+## Math
+|  |
+| ------- |
+| [1512-number-of-good-pairs](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/1512-number-of-good-pairs) |
+## Counting
+|  |
+| ------- |
+| [1512-number-of-good-pairs](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/1512-number-of-good-pairs) |
 <!---LeetCode Topics End-->
