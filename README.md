@@ -95,4 +95,16 @@
 |  |
 | ------- |
 | [0129-sum-root-to-leaf-numbers](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/0129-sum-root-to-leaf-numbers) |
+## Array
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/0217-contains-duplicate) |
+## Hash Table
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/0217-contains-duplicate) |
+## Sorting
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/0217-contains-duplicate) |
 <!---LeetCode Topics End-->
