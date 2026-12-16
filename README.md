@@ -101,4 +101,16 @@
 |  |
 | ------- |
 | [1992-find-all-groups-of-farmland](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/1992-find-all-groups-of-farmland) |
+## String
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/0020-valid-parentheses) |
+## Stack
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/0020-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
