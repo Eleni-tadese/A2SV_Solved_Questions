@@ -106,6 +106,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/0020-valid-parentheses) |
 | [1844-replace-all-digits-with-characters](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/1844-replace-all-digits-with-characters) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
 |  |
 | ------- |
@@ -114,4 +115,8 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/0020-valid-parentheses) |
+## Two Pointers
+|  |
+| ------- |
+| [3884-first-matching-character-from-both-ends](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/3884-first-matching-character-from-both-ends) |
 <!---LeetCode Topics End-->
