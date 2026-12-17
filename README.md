@@ -105,6 +105,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/0020-valid-parentheses) |
+| [1844-replace-all-digits-with-characters](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/1844-replace-all-digits-with-characters) |
 ## Stack
 |  |
 | ------- |
