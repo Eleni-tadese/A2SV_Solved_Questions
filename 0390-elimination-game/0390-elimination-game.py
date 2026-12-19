@@ -1,22 +1,16 @@
 class Solution:
     def lastRemaining(self, n: int) -> int:
-    
-
-        current  =  1
+        head = 1
         step = 1
-
+        left = True
         remaining = n
-        left_to_right = True
 
         while remaining > 1:
+            if left or remaining % 2 == 1:
+                head += step
 
-            if left_to_right or remaining % 2 == 1:
+            remaining //= 2
+            step *= 2
+            left = not left
 
-                current+=step
-
-            step*=2
-            remaining//=2
-
-            left_to_right = not left_to_right
-        
-        return current
+        return head
