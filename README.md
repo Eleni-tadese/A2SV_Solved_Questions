@@ -111,4 +111,12 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/0022-generate-parentheses) |
+## Math
+|  |
+| ------- |
+| [0390-elimination-game](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/0390-elimination-game) |
+## Recursion
+|  |
+| ------- |
+| [0390-elimination-game](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/0390-elimination-game) |
 <!---LeetCode Topics End-->
