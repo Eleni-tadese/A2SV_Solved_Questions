@@ -1,0 +1,17 @@
+import sys
+ 
+ 
+def solve() -> None:
+    data = sys.stdin.read().split()
+    if not data:
+        return
+ 
+    n = int(data[0])
+    percentages = map(int, data[1 : 1 + n])
+    total = sum(percentages)
+ 
+    print(f"{total / n:.12f}")
+ 
+ 
+if __name__ == "__main__":
+    solve()
