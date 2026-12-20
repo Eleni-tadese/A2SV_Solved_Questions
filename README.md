@@ -98,6 +98,7 @@
 ## String
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/0012-integer-to-roman) |
 | [0022-generate-parentheses](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/0022-generate-parentheses) |
 ## Dynamic Programming
 |  |
@@ -114,9 +115,14 @@
 ## Math
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/0012-integer-to-roman) |
 | [0390-elimination-game](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/0390-elimination-game) |
 ## Recursion
 |  |
 | ------- |
 | [0390-elimination-game](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/0390-elimination-game) |
+## Hash Table
+|  |
+| ------- |
+| [0012-integer-to-roman](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/0012-integer-to-roman) |
 <!---LeetCode Topics End-->
