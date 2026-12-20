@@ -1,22 +1,22 @@
 class Solution:
     def intToRoman(self, num: int) -> str:
-        symoly_list=[
-            
-            ["I",1], ["IV",4],["V",5],
-            ["IX",9], ["X",10],["XL",40],
-            ["L",50],["XC",90], ["C",100],
-            ["CD",400], ["D",500],["CM",900], 
-            ["M",1000]
-          
+        values = [
+            1000, 900, 500, 400,
+            100, 90, 50, 40,
+            10, 9, 5, 4, 1
         ]
-        result=''
-        for symbol,value in reversed(symoly_list):
-            if num//value:#2400//1000=2 , integer is true except 0 true
-                count= num//value #2
-                result += count * symbol  # 2* symbol , so 2*M=MM
-                num= num%value
-        return result
 
-        
+        symbols = [
+            "M", "CM", "D", "CD",
+            "C", "XC", "L", "XL",
+            "X", "IX", "V", "IV", "I"
+        ]
 
-        
+        ans = []
+
+        for i in range(len(values)):
+            while num >= values[i]:
+                ans.append(symbols[i])
+                num -= values[i]
+
+        return "".join(ans)
