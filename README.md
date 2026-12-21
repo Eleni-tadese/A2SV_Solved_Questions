@@ -105,9 +105,14 @@
 ## Stack
 |  |
 | ------- |
+| [1003-check-if-word-is-valid-after-substitutions](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/1003-check-if-word-is-valid-after-substitutions) |
 | [2104-sum-of-subarray-ranges](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/2104-sum-of-subarray-ranges) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/2104-sum-of-subarray-ranges) |
+## String
+|  |
+| ------- |
+| [1003-check-if-word-is-valid-after-substitutions](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/1003-check-if-word-is-valid-after-substitutions) |
 <!---LeetCode Topics End-->
