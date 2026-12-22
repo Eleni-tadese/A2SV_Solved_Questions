@@ -117,12 +117,15 @@
 |  |
 | ------- |
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
+| [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/2391-minimum-amount-of-time-to-collect-garbage) |
 ## String
 |  |
 | ------- |
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
+| [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/2391-minimum-amount-of-time-to-collect-garbage) |
 ## Prefix Sum
 |  |
 | ------- |
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
+| [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/2391-minimum-amount-of-time-to-collect-garbage) |
 <!---LeetCode Topics End-->
