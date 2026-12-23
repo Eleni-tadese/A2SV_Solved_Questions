@@ -141,4 +141,12 @@
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Linked List
+|  |
+| ------- |
+| [0021-merge-two-sorted-lists](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/0021-merge-two-sorted-lists) |
+## Recursion
+|  |
+| ------- |
+| [0021-merge-two-sorted-lists](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/0021-merge-two-sorted-lists) |
 <!---LeetCode Topics End-->
