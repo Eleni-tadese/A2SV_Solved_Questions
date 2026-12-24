@@ -149,4 +149,16 @@
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/0021-merge-two-sorted-lists) |
+## Array
+|  |
+| ------- |
+| [1829-maximum-xor-for-each-query](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/1829-maximum-xor-for-each-query) |
+## Bit Manipulation
+|  |
+| ------- |
+| [1829-maximum-xor-for-each-query](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/1829-maximum-xor-for-each-query) |
+## Prefix Sum
+|  |
+| ------- |
+| [1829-maximum-xor-for-each-query](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/1829-maximum-xor-for-each-query) |
 <!---LeetCode Topics End-->
