@@ -155,12 +155,23 @@
 | ------- |
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/1827-minimum-operations-to-make-the-array-increasing) |
 | [1829-maximum-xor-for-each-query](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/1829-maximum-xor-for-each-query) |
+| [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [1829-maximum-xor-for-each-query](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/1829-maximum-xor-for-each-query) |
+| [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
 ## Prefix Sum
 |  |
 | ------- |
 | [1829-maximum-xor-for-each-query](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/1829-maximum-xor-for-each-query) |
+| [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
+## Queue
+|  |
+| ------- |
+| [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
+## Sliding Window
+|  |
+| ------- |
+| [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
 <!---LeetCode Topics End-->
