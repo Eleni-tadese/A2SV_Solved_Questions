@@ -124,6 +124,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [1248-count-number-of-nice-subarrays](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/1248-count-number-of-nice-subarrays) |
 | [2799-count-complete-subarrays-in-an-array](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/2799-count-complete-subarrays-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## String
@@ -154,6 +155,7 @@
 ## Array
 |  |
 | ------- |
+| [1248-count-number-of-nice-subarrays](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/1248-count-number-of-nice-subarrays) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/1827-minimum-operations-to-make-the-array-increasing) |
 | [1829-maximum-xor-for-each-query](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/1829-maximum-xor-for-each-query) |
@@ -167,6 +169,7 @@
 ## Prefix Sum
 |  |
 | ------- |
+| [1248-count-number-of-nice-subarrays](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/1248-count-number-of-nice-subarrays) |
 | [1829-maximum-xor-for-each-query](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/1829-maximum-xor-for-each-query) |
 | [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
 ## Queue
@@ -176,7 +179,12 @@
 ## Sliding Window
 |  |
 | ------- |
+| [1248-count-number-of-nice-subarrays](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/1248-count-number-of-nice-subarrays) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [2799-count-complete-subarrays-in-an-array](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/2799-count-complete-subarrays-in-an-array) |
 | [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
+## Math
+|  |
+| ------- |
+| [1248-count-number-of-nice-subarrays](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/1248-count-number-of-nice-subarrays) |
 <!---LeetCode Topics End-->
