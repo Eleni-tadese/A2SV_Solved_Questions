@@ -154,6 +154,7 @@
 ## Array
 |  |
 | ------- |
+| [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/1827-minimum-operations-to-make-the-array-increasing) |
 | [1829-maximum-xor-for-each-query](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/1829-maximum-xor-for-each-query) |
 | [2799-count-complete-subarrays-in-an-array](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/2799-count-complete-subarrays-in-an-array) |
@@ -175,6 +176,7 @@
 ## Sliding Window
 |  |
 | ------- |
+| [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [2799-count-complete-subarrays-in-an-array](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/2799-count-complete-subarrays-in-an-array) |
 | [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
 <!---LeetCode Topics End-->
