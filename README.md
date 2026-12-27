@@ -136,6 +136,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/0045-jump-game-ii) |
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/1827-minimum-operations-to-make-the-array-increasing) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Sorting
@@ -157,6 +158,7 @@
 ## Array
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/0045-jump-game-ii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/1248-count-number-of-nice-subarrays) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/1827-minimum-operations-to-make-the-array-increasing) |
@@ -190,4 +192,8 @@
 |  |
 | ------- |
 | [1248-count-number-of-nice-subarrays](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/1248-count-number-of-nice-subarrays) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0045-jump-game-ii](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/0045-jump-game-ii) |
 <!---LeetCode Topics End-->
