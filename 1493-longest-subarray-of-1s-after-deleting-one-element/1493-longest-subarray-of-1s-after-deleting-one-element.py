@@ -1,12 +1,18 @@
 class Solution:
-    def longestSubarray(self, nums: List[int]) -> int:
-        start=0
-        zero=-1
-        longest=0
+    def longestSubarray(self, nums):
+        left = 0
+        zeros = 0
+        ans = 0
 
-        for i in range(len(nums)):
-            if nums[i]==0:
-                start = zero +1
-                zero =i
-            longest=max(longest,i-start)
-        return longest
+        for right in range(len(nums)):
+            if nums[right] == 0:
+                zeros += 1
+
+            while zeros > 1:
+                if nums[left] == 0:
+                    zeros -= 1
+                left += 1
+
+            ans = max(ans, right - left)
+
+        return ans
