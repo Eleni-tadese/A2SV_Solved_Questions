@@ -142,6 +142,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0047-permutations-ii](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/0047-permutations-ii) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Counting
 |  |
@@ -159,6 +160,7 @@
 |  |
 | ------- |
 | [0045-jump-game-ii](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/0045-jump-game-ii) |
+| [0047-permutations-ii](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/0047-permutations-ii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/1248-count-number-of-nice-subarrays) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
@@ -199,4 +201,8 @@
 | ------- |
 | [0045-jump-game-ii](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/0045-jump-game-ii) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
+## Backtracking
+|  |
+| ------- |
+| [0047-permutations-ii](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/0047-permutations-ii) |
 <!---LeetCode Topics End-->
