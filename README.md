@@ -169,6 +169,7 @@
 | [1829-maximum-xor-for-each-query](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/1829-maximum-xor-for-each-query) |
 | [2799-count-complete-subarrays-in-an-array](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/2799-count-complete-subarrays-in-an-array) |
 | [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -180,6 +181,7 @@
 | [1248-count-number-of-nice-subarrays](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/1248-count-number-of-nice-subarrays) |
 | [1829-maximum-xor-for-each-query](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/1829-maximum-xor-for-each-query) |
 | [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Queue
 |  |
 | ------- |
