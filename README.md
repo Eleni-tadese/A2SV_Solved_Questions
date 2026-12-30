@@ -126,12 +126,14 @@
 | ------- |
 | [1248-count-number-of-nice-subarrays](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/1248-count-number-of-nice-subarrays) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/1358-number-of-substrings-containing-all-three-characters) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2799-count-complete-subarrays-in-an-array](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/2799-count-complete-subarrays-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## String
 |  |
 | ------- |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/1358-number-of-substrings-containing-all-three-characters) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Greedy
 |  |
@@ -148,6 +150,7 @@
 ## Counting
 |  |
 | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Linked List
 |  |
@@ -169,6 +172,7 @@
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/1827-minimum-operations-to-make-the-array-increasing) |
 | [1829-maximum-xor-for-each-query](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/1829-maximum-xor-for-each-query) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2799-count-complete-subarrays-in-an-array](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/2799-count-complete-subarrays-in-an-array) |
 | [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
