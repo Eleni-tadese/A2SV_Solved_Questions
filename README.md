@@ -134,6 +134,7 @@
 |  |
 | ------- |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/1358-number-of-substrings-containing-all-three-characters) |
+| [2024-maximize-the-confusion-of-an-exam](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/2024-maximize-the-confusion-of-an-exam) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Greedy
@@ -188,6 +189,7 @@
 | ------- |
 | [1248-count-number-of-nice-subarrays](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/1248-count-number-of-nice-subarrays) |
 | [1829-maximum-xor-for-each-query](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/1829-maximum-xor-for-each-query) |
+| [2024-maximize-the-confusion-of-an-exam](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/2024-maximize-the-confusion-of-an-exam) |
 | [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Queue
@@ -201,6 +203,7 @@
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
+| [2024-maximize-the-confusion-of-an-exam](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/2024-maximize-the-confusion-of-an-exam) |
 | [2799-count-complete-subarrays-in-an-array](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/2799-count-complete-subarrays-in-an-array) |
 | [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
 ## Math
@@ -233,4 +236,8 @@
 |  |
 | ------- |
 | [2261-k-divisible-elements-subarrays](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/2261-k-divisible-elements-subarrays) |
+## Binary Search
+|  |
+| ------- |
+| [2024-maximize-the-confusion-of-an-exam](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/2024-maximize-the-confusion-of-an-exam) |
 <!---LeetCode Topics End-->
