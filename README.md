@@ -133,6 +133,7 @@
 ## String
 |  |
 | ------- |
+| [0006-zigzag-conversion](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/0006-zigzag-conversion) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/2024-maximize-the-confusion-of-an-exam) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/2053-kth-distinct-string-in-an-array) |
