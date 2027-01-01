@@ -240,5 +240,10 @@
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/0278-first-bad-version) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/2024-maximize-the-confusion-of-an-exam) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
