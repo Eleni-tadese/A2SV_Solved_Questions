@@ -170,6 +170,7 @@
 | [0045-jump-game-ii](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/0045-jump-game-ii) |
 | [0047-permutations-ii](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/0047-permutations-ii) |
 | [0055-jump-game](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/0055-jump-game) |
+| [0118-pascals-triangle](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/0118-pascals-triangle) |
 | [1004-max-consecutive-ones-iii](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/1004-max-consecutive-ones-iii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/1248-count-number-of-nice-subarrays) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
@@ -219,6 +220,7 @@
 | ------- |
 | [0045-jump-game-ii](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/0055-jump-game) |
+| [0118-pascals-triangle](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/0118-pascals-triangle) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 ## Backtracking
 |  |
