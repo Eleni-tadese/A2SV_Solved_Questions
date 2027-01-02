@@ -149,6 +149,7 @@
 |  |
 | ------- |
 | [0047-permutations-ii](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/0047-permutations-ii) |
+| [0147-insertion-sort-list](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/0147-insertion-sort-list) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Counting
 |  |
@@ -160,6 +161,7 @@
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/0021-merge-two-sorted-lists) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/0083-remove-duplicates-from-sorted-list) |
+| [0147-insertion-sort-list](https://github.com/Eleni-tadese/A2SV_Solved_Questions/tree/master/0147-insertion-sort-list) |
 ## Recursion
 |  |
 | ------- |
